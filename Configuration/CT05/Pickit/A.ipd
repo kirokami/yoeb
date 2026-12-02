@@ -78,7 +78,7 @@
 /////////
 [Type] == "Nightmare Map" # [StashItem] == "true" 
 [Type] == "Map (Tier 16)" && [Rarity] == "Normal" # [StashItem] == "true" 
-[Type] == "Map (Tier 16)" && [Rarity] == "Magic" # [StashItem] == "true" 
+[Type] == "Map (Tier 16)" && [Rarity] == "Magic" # [ForceSellItem] == "true" 
 [Type] == "Map (Tier 16)" && [Rarity] == "Rare" # [StashItem] == "true" 
 //[Type] == "Map (Tier 16)" && [Rarity] == "Unique" # [ForceSellItem] == "true"
 
@@ -178,20 +178,20 @@
 
 //// Low Price Currency
 
-[Type] == "Orb of Alteration" # [StashItem] == "true"////
-[Type] == "Orb of Regret"# [StashItem] == "true"////
+//[Type] == "Orb of Alteration" # [StashItem] == "true"////
+//[Type] == "Orb of Regret"# [StashItem] == "true"////
 //[Type] == "Orb of Unmaking"# [StashItem] == "true"////
 //[Type] == "Enkindling Orb"# [StashItem] == "true"////
 //[Type] == "Instilling Orb" # [StashItem] == "true" //	//
-[Type] == "Orb of Scouring"# [StashItem] == "true"////
-[Type] == "Regal Orb" # [StashItem] == "true"////
+//[Type] == "Orb of Scouring"# [StashItem] == "true"////
+//[Type] == "Regal Orb" # [StashItem] == "true"////
 //[Type] == "Orb of Horizons"# [StashItem] == "true"////
 
 [Type] == "Orb of Chance" #[StashItem] == "true"////
 //[Type] == "Blacksmith's Whetstone" # [StashItem] == "true" //	//
 //[Type] == "Armourer's Scrap" # [StashItem] == "true" //	//
-[Type] == "Glassblower's Bauble" # [StashItem] == "true" //	//
-[Type] == "Blessed Orb" # [StashItem] == "true" //	//
+//[Type] == "Glassblower's Bauble" # [StashItem] == "true" //	//
+//[Type] == "Blessed Orb" # [StashItem] == "true" //	//
 
 [Type] == "Enhance Support" #[StashItem] == "true"////
 
@@ -202,7 +202,7 @@
 
 ////
 
-[Type] == "Vaal Orb" # [StashItem] == "true" //	//
+//[Type] == "Vaal Orb" # [StashItem] == "true" //	//
 [Type] == "Chaos Orb" # [StashItem] == "true"////
 [Type] == "Divine Orb" # [StashItem] == "true"////
 [Type] == "Exalted Orb" # [StashItem] == "true"////
@@ -211,6 +211,20 @@
 [Type] == "Mirror Shard"# [StashItem] == "true"////
 [Type] == "Ancient Shard"# [StashItem] == "true"////
 [Type] == "Exalted Shard"# [StashItem] == "true"////
+
+
+//幻象
+[Type] == "Simulacrum Splinter"# [StashItem] == "true"////
+[Type] == "Delirium Orb"# [StashItem] == "true"////
+[Type] == "Blighted Delirium Orb"# [StashItem] == "true"////
+[Type] == "Timeless Delirium Orb"# [StashItem] == "true"////
+[Type] == "Diviner's Delirium Orb"# [StashItem] == "true"////
+[Type] == "Fossilised Delirium Orb"# [StashItem] == "true"////
+[Type] == "Whispering Delirium Orb"# [StashItem] == "true"////
+[Type] == "Singular Delirium Orb"# [StashItem] == "true"////
+[Type] == "Fine Delirium Orb"# [StashItem] == "true"////
+[Type] == "Thaumaturge's Delirium Orb"# [StashItem] == "true"////
+[Type] == "Blacksmith's Delirium Orb"# [StashItem] == "true"////
 
 [Type] == "Orb of Annulment"# [StashItem] == "true"////
 [Type] == "Gemcutter's Prism"# [StashItem] == "true"////
@@ -324,7 +338,7 @@
 [Type] == "The Miracle" # [StashItem] == "true" //
 [Type] == "The Silly Boy" # [StashItem] == "true" //
 [Type] == "The Slumbering Beast" # [StashItem] == "true" //
-[Type] == "The Wrath" # [StashItem] == "true"
+//[Type] == "The Wrath" # [StashItem] == "true"
 /////////
 
 //[Category] == "Map" && [MapTier] >= "1" && [Rarity] == "Unique" #[ForceSellItem] == "true" // //
