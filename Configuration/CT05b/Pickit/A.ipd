@@ -78,15 +78,15 @@
 /////////
 [Type] == "Nightmare Map" # [StashItem] == "true" 
 [Type] == "Map (Tier 16)" && [Rarity] == "Normal" # [StashItem] == "true" 
-[Type] == "Map (Tier 16)" && [Rarity] == "Magic" # [ForceSellItem] == "true" 
+[Type] == "Map (Tier 16)" && [Rarity] == "Magic" # [StashItem] == "true" 
 [Type] == "Map (Tier 16)" && [Rarity] == "Rare" # [StashItem] == "true" 
 //[Type] == "Map (Tier 16)" && [Rarity] == "Unique" # [ForceSellItem] == "true"
 
 ////////////////////////////////ForceSell/////////////////////////////////
 
 [Type] == "Map (Tier 16)" && [map_zana_influence] >= "1" # [StashItem] =="true" 
-[Type] == "Map (Tier 16)" && [map_contains_citadel]>="1"# [StashItem] =="true" 
-[Type] == "Map (Tier 16)" && [map_elder_boss_variation]>="1"# [StashItem] =="true" 
+[Type] == "Map (Tier 16)" && [map_contains_citadel]>="1"# [ForceSellItem] =="true" 
+[Type] == "Map (Tier 16)" && [map_elder_boss_variation]>="1"# [ForceSellItem] =="true" 
 
 //Specil Map//
 [Type] == "Synthesised Map" # [StashItem] == "true" 
@@ -187,13 +187,13 @@
 //[Type] == "Regal Orb" # [StashItem] == "true"////
 //[Type] == "Orb of Horizons"# [StashItem] == "true"////
 
-[Type] == "Orb of Chance" #[StashItem] == "true"////
+//[Type] == "Orb of Chance" #[StashItem] == "true"////
 //[Type] == "Blacksmith's Whetstone" # [StashItem] == "true" //	//
 //[Type] == "Armourer's Scrap" # [StashItem] == "true" //	//
 //[Type] == "Glassblower's Bauble" # [StashItem] == "true" //	//
 //[Type] == "Blessed Orb" # [StashItem] == "true" //	//
 
-[Type] == "Enhance Support" #[StashItem] == "true"////
+//[Type] == "Enhance Support" #[StashItem] == "true"////
 
 //[Type] == "Orb of Alchemy" # [StashItem] =="true"// Dian Jin
 
@@ -216,15 +216,15 @@
 //幻象
 [Type] == "Simulacrum Splinter"# [StashItem] == "true"////
 [Type] == "Delirium Orb"# [StashItem] == "true"////
-[Type] == "Blighted Delirium Orb"# [StashItem] == "true"////
-[Type] == "Timeless Delirium Orb"# [StashItem] == "true"////
-[Type] == "Diviner's Delirium Orb"# [StashItem] == "true"////
-[Type] == "Fossilised Delirium Orb"# [StashItem] == "true"////
-[Type] == "Whispering Delirium Orb"# [StashItem] == "true"////
-[Type] == "Singular Delirium Orb"# [StashItem] == "true"////
-[Type] == "Fine Delirium Orb"# [StashItem] == "true"////
-[Type] == "Thaumaturge's Delirium Orb"# [StashItem] == "true"////
-[Type] == "Blacksmith's Delirium Orb"# [StashItem] == "true"////
+//[Type] == "Blighted Delirium Orb"# [StashItem] == "true"////
+//[Type] == "Timeless Delirium Orb"# [StashItem] == "true"////
+//[Type] == "Diviner's Delirium Orb"# [StashItem] == "true"////
+//[Type] == "Fossilised Delirium Orb"# [StashItem] == "true"////
+//[Type] == "Whispering Delirium Orb"# [StashItem] == "true"////
+//[Type] == "Singular Delirium Orb"# [StashItem] == "true"////
+//[Type] == "Fine Delirium Orb"# [StashItem] == "true"////
+//[Type] == "Thaumaturge's Delirium Orb"# [StashItem] == "true"////
+//[Type] == "Blacksmith's Delirium Orb"# [StashItem] == "true"////
 
 [Type] == "Orb of Annulment"# [StashItem] == "true"////
 [Type] == "Gemcutter's Prism"# [StashItem] == "true"////
@@ -247,8 +247,8 @@
 //[Type] == "Timeless Templar Emblem" # [StashItem] == "true"////
 //[Type] == "Timeless Vaal Emblem"# [StashItem] == "true"////
 
-[Type] == "Empower Support" #[StashItem] == "true"////
-[Type] == "Enlighten Support" #[StashItem] == "true"////
+//[Type] == "Empower Support" #[StashItem] == "true"////
+//[Type] == "Enlighten Support" #[StashItem] == "true"////
 
 
 //ninja 3.27
